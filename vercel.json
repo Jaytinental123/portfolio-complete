@@ -1,6 +1,13 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/Joy_Omowaye_CV.pdf",
+      "destination": "https://docs.google.com/document/d/1IU-9803P_xUI0bHIP6cHU12OuW3IvIZZCZdJLITorUI/export?format=pdf",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     { "source": "/(work|about|cv|contact|case)(.*)", "destination": "/index.html" }
   ]
